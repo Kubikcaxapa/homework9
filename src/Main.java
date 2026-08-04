@@ -15,8 +15,8 @@ void main() {
             min = i;
         }
     }
-    float mean = sum / inputArray1.length;
-    float[] outputArray1 = {sum, max, min, mean};
+    float avg = (float)sum / inputArray1.length;
+    float[] outputArray1 = {sum, max, min, avg};
     System.out.println(Arrays.toString(inputArray1));
     System.out.println(Arrays.toString(outputArray1));
     //Задача 2
